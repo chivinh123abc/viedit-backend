@@ -1,1 +1,1 @@
-"""Xử lý văn bản, dịch nháp và trích xuất ngữ cảnh cho ViEdit AI."""
+"""Quản lý tài liệu, dự án và tác vụ của ViEdit AI."""

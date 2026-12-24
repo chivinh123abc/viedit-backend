@@ -1,5 +1,11 @@
-# ViEdit AI · Xử lý tác phẩm
+# ViEdit AI · Backend
 
-Thành viên B phụ trách `io/` để đọc tệp, `translate/` để dịch theo lô và `context/` để tìm dẫn chứng. Thành viên D bổ sung phần xuất tài liệu vào `io/`.
+Backend tiếp nhận yêu cầu của frontend, quản lý tài liệu và điều phối các tác vụ AI. Mã được tổ chức theo chức năng.
 
-Kho này được gắn ở `pipeline/` trong ViEdit AI. Kiểm tra từ thư mục gốc của dự án bằng Python 3.13 với `python -c "import pipeline.io, pipeline.translate, pipeline.context"`.
+- `api/` định nghĩa các thao tác của frontend.
+- `io/` đọc TXT, PDF, DOCX và xuất bản đã duyệt.
+- `service/` kiểm tra quyền xử lý, gọi AI service và ghép kết quả theo mã đoạn.
+- `jobs/` quản lý hàng đợi, giới hạn, tiến độ và thử lại.
+- `db/` lưu dự án, phiên bản biên tập và phiếu chấm bằng SQLite.
+
+Dùng Python 3.13 và `python -m pip install -r requirements.txt` trong kho này. Các thư mục hiện là khung cho bước triển khai API. Giữ thông tin nhận dạng người chấm và dữ liệu dự án ngoài Git.
